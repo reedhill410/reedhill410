@@ -3,7 +3,7 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - [Creating a SIEM Lab (Wazuh)](https://github.com/reedhill410/WazuhSIEMLab)
-- [Enterprise Network Lab](Link)
+- [Enterprise Network Lab](https://github.com/reedhill410/EnterpriseNetworkLab.git)
 
 <h2>📃 Certifications:</h2>
 
