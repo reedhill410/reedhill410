@@ -2,9 +2,10 @@
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
+- [BTLO - Network Analysis: Ransomeware](https://github.com/reedhill410/BTLO-RansomwareNetworkAnalysis)
 - [Creating a SIEM Lab (Wazuh)](https://github.com/reedhill410/WazuhSIEMLab)
 - [Enterprise Network Lab](https://github.com/reedhill410/EnterpriseNetworkLab.git)
-- [BTLO - Network Analysis: Ransomeware](https://github.com/reedhill410/BTLO-RansomwareNetworkAnalysis)
+
 
 <h2>📃 Certifications:</h2>
 
