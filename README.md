@@ -4,7 +4,6 @@
 
 - [BTLO - Network Analysis: Ransomeware](https://github.com/reedhill410/BTLO-RansomwareNetworkAnalysis)
 - [Creating a SIEM Lab (Wazuh)](https://github.com/reedhill410/WazuhSIEMLab)
-- [Basic Network Configuration Lab](https://github.com/reedhill410/BasicNetworkConfigurationLab)
 
 <h2>📃 Certifications:</h2>
 
